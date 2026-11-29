@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv2md"
+version = "1.0.1"
+description = "csv2md —— 零依赖的 CSV → Markdown 表格转换器:分隔符自动嗅探、竖线安全转义、列对齐可调"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "JAKE1266" }]
+keywords = ["csv", "markdown", "table", "converter", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Simplified)",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/JAKE1266/csv2md"
+Issues = "https://github.com/JAKE1266/csv2md/issues"
+
+[project.scripts]
+csv2md = "csv2md.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
