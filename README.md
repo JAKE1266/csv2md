@@ -1,3 +1,5 @@
+> **已并入 [pykit](https://github.com/JAKE1266/pykit)，请使用 pykit csv2md** — 本仓库保留为历史参考。
+
 # csv2md
 
 > 零依赖的 CSV → Markdown 表格转换器:分隔符自动嗅探、竖线安全转义、列对齐可调。
